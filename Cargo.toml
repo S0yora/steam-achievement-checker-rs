@@ -1,0 +1,15 @@
+[package]
+name = "SteamAchievementChecker"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+steamworks = "0.12.2"
+winapi = { version = "0.3.9", features = ["winuser"] }
+auto-launch = "0.5.0"
+lazy_static = "1.5.0"
+serde = { version = "1.0.225", features = ["derive"] }
+serde_json = "1.0.145"
+litcrypt = "0.4.0"
+widestring = "1.2.0"
+

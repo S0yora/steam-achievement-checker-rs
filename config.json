@@ -1,0 +1,18 @@
+{
+    "app_name": "SteamAchivementChecker",
+    "achievement_list": ["Регрессия", "Атомный привет"],
+    "game_id": 257420,
+    "messages": {
+        "achievement": {
+            "unlock": "Achievement unlocked:\n\n",
+            "not_unlock": "The achievement is not unlocked. Check - every 5 seconds.\n\n",
+            "not_found": "Achievement not found:\n\n",
+            "not_check": "Achievement check error.\n\n"
+        },
+        "steam_init": {
+            "success": "STEAM CLIENT INIT: success",
+            "error": "STEAM CLIENT INIT: failed\n\nCheck - every 10 seconds.\n\n"
+        },
+        "invalid_exe_path": "RUN AUTOSTART EXE: failed:\n\n"
+    }
+}
